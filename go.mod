@@ -6,7 +6,7 @@ require (
 	github.com/gofiber/fiber/v3 v3.7.0
 	github.com/hashicorp/go-set/v3 v3.0.1
 	github.com/magefile/mage v1.17.2
-	github.com/nao1215/imaging v1.0.13
+	github.com/nao1215/imaging v1.0.14
 	go.yaml.in/yaml/v3 v3.0.6
 )
 
