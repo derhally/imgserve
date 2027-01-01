@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # release-please labels its PRs
   pull-requests: write
 
 jobs:
@@ -14,5 +15,7 @@ jobs:
     steps:
       - uses: googleapis/release-please-action@v5
         with:
+          # Uses the default GITHUB_TOKEN, whose tags don't trigger other workflows.
+          # After a release, publish the binaries manually:
+          #   gh workflow run release.yml --ref vX.Y.Z
           release-type: go
-          token: ${{ secrets.RELEASE_PLEASE }}
