@@ -7,6 +7,8 @@ on:
     # run only against tags
     tags:
       - "v*"
+  # Run against a tag to publish it; any other ref only builds a snapshot.
+  workflow_dispatch:
 
 permissions:
   contents: write
